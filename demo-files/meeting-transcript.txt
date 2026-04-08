@@ -1,0 +1,6 @@
+Meeting Transcript (Ops/Legal)
+
+Legal: We need explicit SOC 2 Type II evidence before procurement sign-off.
+Ops: Vendor says 99.9% uptime, but they can only commit to 99.5% for our region.
+Security: Clarify encryption key management and audit logging retention.
+

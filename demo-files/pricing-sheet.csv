@@ -1,0 +1,5 @@
+tier,monthly_cost,users_included,overage_per_user
+Standard,4200,50,60
+Enterprise,6900,100,55
+GovCloud,8200,100,70
+

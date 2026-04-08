@@ -1,0 +1,6 @@
+Risk Register (Q3)
+
+1) Data residency ambiguity for EU customers.
+2) Contract termination clause lacks pro-rata refund.
+3) Integration timeline depends on vendor professional services availability.
+

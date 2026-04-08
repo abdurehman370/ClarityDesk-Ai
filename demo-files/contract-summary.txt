@@ -1,0 +1,7 @@
+Contract Summary
+
+- Term: 24 months
+- Renewal: Auto-renew unless notice 60 days prior
+- Uptime SLA: 99.5% (regional)
+- Liability cap: 12 months fees
+

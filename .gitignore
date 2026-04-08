@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.local
+.next
+.turbo
+*.log
+
+# Generated Prisma Client (run `prisma generate` after cloning)
+apps/api/src/generated/

@@ -1,0 +1,14 @@
+NimbusCRM Vendor Proposal (Excerpt)
+
+Pricing:
+- Base subscription: $48,000 / year
+- Implementation services: $22,500 one-time
+
+Security:
+- Data encryption at rest: AES-256
+- SOC 2 Type II: In progress (target Q4)
+
+SLA:
+- Uptime commitment: 99.9%
+- Support response: P1 within 1 hour
+
